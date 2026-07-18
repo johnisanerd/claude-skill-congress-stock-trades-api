@@ -1,0 +1,22 @@
+{
+  "name": "claude-skill-congress-stock-trades-api",
+  "owner": {
+    "name": "John Cole",
+    "email": "29712567+johnisanerd@users.noreply.github.com"
+  },
+  "metadata": {
+    "description": "Query US Congressional stock trades and financial disclosures as structured JSON with the Apify Congress Financial Disclosures and Stock Trades API.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "apify-congress-stock-trades-api",
+      "source": "./apify-congress-stock-trades-api",
+      "skills": "./",
+      "description": "Query disclosed US Congress stock trades by member, ticker, or date range. One row per House or Senate PTR transaction with member, chamber, ticker, transaction type, amount bracket, dates, and filing IDs.",
+      "keywords": ["apify", "congress", "stock-trades", "financial-disclosures", "ptr", "stock-act", "json", "government-data", "mcp", "claude"],
+      "category": "data-extraction",
+      "version": "1.0.0"
+    }
+  ]
+}
